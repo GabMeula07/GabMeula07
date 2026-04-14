@@ -26,7 +26,7 @@ I am studying Web Development. The purpose of this profile is to store my projec
 ---
 
 ### 📊 GitHub Stats
-![GitHub stats](https://github-readme-stats.vercel.app/api?username=GabMeula07&show_icons=true)
+![GitHub Stats](https://streak-stats.demolab.com?user=GabMeula07&theme=tokyonight&hide_border=true)
 
 
 

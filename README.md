@@ -8,14 +8,13 @@
 
 <br>
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-conversar-1B1919?style=flat-square&logo=linkedin&logoColor=EDEAE6&labelColor=0A0909)](https://www.linkedin.com/in/SEU-USUARIO)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-conversar-1B1919?style=flat-square&logo=linkedin&logoColor=EDEAE6&labelColor=0A0909)](https://www.linkedin.com/in/gabrielmeula)
 [![GitHub](https://img.shields.io/badge/GitHub-GabMeula07-1B1919?style=flat-square&logo=github&logoColor=EDEAE6&labelColor=0A0909)](https://github.com/GabMeula07)
 
 </div>
-
 <br>
 
-## `# whoami`
+## whoami
 
 Dev e engenheiro de dados full stack. Passei três anos num time pequeno construindo do zero o que precisava funcionar de verdade: ETLs, automações e visualização estatística.
 
@@ -25,7 +24,7 @@ Fora do trabalho, faço projetos próprios, incluindo jogos.
 
 <br>
 
-## `# stack`
+## stack
 
 **Linguagens**
 
@@ -57,7 +56,7 @@ Fora do trabalho, faço projetos próprios, incluindo jogos.
 
 <br>
 
-## `# atividade`
+## atividade
 
 <div align="center">
 
